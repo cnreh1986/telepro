@@ -1,0 +1,38 @@
+TelePro — portable macOS bundle
+===============================
+
+Requirements
+- macOS 14 Sonoma or later
+- Apple Silicon (M1/M2/M3/M4) or Intel Mac
+
+What's in this folder
+- Open TelePro.command  Double-click this first on a new Mac (clears Gatekeeper block)
+- TelePro.app           Main menu-bar teleprompter
+- TelePro Toggle.app    Double-click to start/stop TelePro later
+- HOW_TO_RUN.txt        This file
+
+First launch on another Mac (important)
+macOS may show: Apple could not verify “TelePro” is free of malware…
+That is normal for this portable build (ad-hoc signed, not notarized). Fix once:
+
+1. Copy this whole folder to the other Mac (AirDrop, USB, shared drive).
+2. Double-click Open TelePro.command
+   - If macOS asks about Terminal/script, choose Open.
+3. TelePro launches; look for the TelePro icon in the menu bar.
+
+Alternatives if you prefer not to use the .command file
+Option A:
+  - Right-click TelePro.app → Open → Open
+Option B (Terminal):
+  xattr -cr "/path/to/this/folder/TelePro.app"
+  xattr -cr "/path/to/this/folder/TelePro Toggle.app"
+  Then double-click TelePro.app.
+
+Optional
+- Drag TelePro.app into /Applications
+- Keep TelePro Toggle.app next to TelePro.app (or on the Desktop after installing to /Applications)
+
+Notes
+- No Xcode or network account is required on the destination Mac.
+- This build is ad-hoc signed (no Apple Developer ID notarization).
+- The Gatekeeper step is usually needed only once per Mac after copy.
